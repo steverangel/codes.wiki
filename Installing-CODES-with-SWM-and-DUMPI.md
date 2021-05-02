@@ -1,7 +1,7 @@
 # Notes
-You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs master branch of SWM and CODES. Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail. 
-## Environment Setup
-On JLSE load the following modules:
+You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs master branch of SWM and CODES.  
+## Argonne JLSE Environment Setup
+Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail.
 ```
 module purge
 module use /soft/modulefiles
@@ -43,6 +43,7 @@ make -j 4
 make install
 ```
 ## Install DUMPI
+As noted [here](https://github.com/codes-org/codes/wiki/installation) `libdumpi` needs to be dissabled.
 ```
 git clone https://github.com/sstsimulator/sst-dumpi.git
 export CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
