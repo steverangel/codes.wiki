@@ -1,6 +1,15 @@
 # Install Notes
-You will need to install the following software in order. 
+You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. Note: DUMPI support needs master branch of SWM and CODES. 
 
+On JLSE load the following modules:
+```
+module purge
+module use /soft/modulefiles
+module load openmpi/2.1.6-gcc
+module load cmake
+module load spack
+module load boost
+```
 ## Install ROSS
 ```
 git clone http://github.com/carothersc/ROSS.git
@@ -11,33 +20,6 @@ ARCH=x86_64 CC=mpicc CXX=mpicxx cmake -DCMAKE_INSTALL_PREFIX=../install ../
 make -j 4
 make install
 ```
-## Install SWM
-```
-git clone https://github.com/steverangel/SWM-workloads-fork.git
-cd SWM-workloads-fork
-git checkout kevin-updates
-git branch --show-current
-cd swm
-./prepare.sh
-mkdir build
-cd build
-../configure --prefix=/your/path/SWM-workloads-fork/swm/install
-make -j 4
-make install
-```
-
-## Install DUMPI
-```
-git clone https://github.com/sstsimulator/sst-dumpi.git
-export CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
-./bootstrap.sh
-mkdir build
-cd build
-../configure --enable-libundumpi --enable-libdumpi CC=mpicc --prefix=/your/path/sst-dumpi/install
-make -j 4
-make install
-```
-
 ## Install ARGOBOTS
 ```
 git clone https://github.com/pmodels/argobots.git
@@ -48,12 +30,33 @@ cd build
 make
 make install
 ```
-
+## Install SWM
+```
+git clone https://github.com/steverangel/SWM-workloads-fork.git
+cd SWM-workloads-fork
+cd swm
+./prepare.sh
+mkdir build
+cd build
+../configure --prefix=/home/erangel/Threadwork/SWM-workloads-fork/swm/install
+make -j 4
+make install
+```
+## Install DUMPI
+```
+git clone https://github.com/sstsimulator/sst-dumpi.git
+export CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
+./bootstrap.sh
+mkdir build
+cd build
+../configure --disable-libdumpi --enable-libundumpi CC=mpicc --prefix=/home/erangel/Threadwork/sst-dumpi/install
+make -j 4
+make install
+```
 ## Install CODES
-[Reference guide](https://github.com/codes-org/codes/wiki/online-workloads)
+This [reference guide](https://github.com/codes-org/codes/wiki/online-workloads) may be useful. 
 ```
 git clone https://github.com/steverangel/codes.git
-git checkout kevin-tmp-injection-and-mpireplay
 ./prepare
 mkdir build
 cd build
@@ -61,4 +64,3 @@ cd build
 make -j4
 make install
 ```
-
