@@ -1,4 +1,4 @@
-# Install Notes
+# CODES with SWM and DUMPI Instalation Notes
 You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. Note: DUMPI support needs master branch of SWM and CODES. 
 
 On JLSE load the following modules:
