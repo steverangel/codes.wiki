@@ -1,6 +1,6 @@
-# CODES with SWM and DUMPI Instalation Notes
-You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. Note: DUMPI support needs master branch of SWM and CODES. 
-
+# Notes
+You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs master branch of SWM and CODES. Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail. 
+## Environment Setup
 On JLSE load the following modules:
 ```
 module purge
@@ -10,7 +10,6 @@ module load cmake
 module load spack
 module load boost
 ```
-note: intelmpi seems to have an issue causing some CODES verification tests (make check) to fail. 
 ## Install ROSS
 ```
 git clone http://github.com/carothersc/ROSS.git
