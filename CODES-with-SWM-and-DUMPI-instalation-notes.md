@@ -10,6 +10,7 @@ module load cmake
 module load spack
 module load boost
 ```
+note: intelmpi seems to have an issue causing some CODES verification tests (make check) to fail. 
 ## Install ROSS
 ```
 git clone http://github.com/carothersc/ROSS.git
