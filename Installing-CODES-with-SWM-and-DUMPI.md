@@ -1,5 +1,5 @@
 # Notes
-You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs master branch of SWM and CODES.  
+You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs `hacc-swm` branch of SWM and CODES. 
 ## Argonne JLSE Environment Setup
 Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail.
 ```
@@ -31,8 +31,10 @@ make
 make install
 ```
 ## Install SWM
+The `hacc-swm` branch is based on `master`.
 ```
 git clone https://github.com/steverangel/SWM-workloads-fork.git
+git checkout hacc-swm
 cd SWM-workloads-fork
 cd swm
 ./prepare.sh
