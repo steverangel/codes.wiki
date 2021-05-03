@@ -48,7 +48,6 @@ make install
 As noted [here](https://github.com/codes-org/codes/wiki/installation) `libdumpi` needs to be dissabled.
 ```
 git clone https://github.com/sstsimulator/sst-dumpi.git
-export CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
 ./bootstrap.sh
 mkdir build
 cd build
