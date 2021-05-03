@@ -22,6 +22,7 @@ make install
 ## Install SWFFT
 ```
 git clone https://xgitlab.cels.anl.gov/hacc/SWFFT.git
+cd SWFFT
 export DFFT_MPI_LDFLAGS="-L$PATH_TO_DUMPI/lib -ldumpi"
 make
 ```
