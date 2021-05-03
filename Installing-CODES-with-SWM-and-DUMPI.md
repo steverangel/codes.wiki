@@ -55,9 +55,10 @@ make -j 4
 make install
 ```
 ## Install CODES
-This [reference guide](https://github.com/codes-org/codes/wiki/online-workloads) may be useful. 
+This [reference guide](https://github.com/codes-org/codes/wiki/online-workloads) may be useful. The `hacc-swm` branch is based on `master`.
 ```
 git clone https://github.com/steverangel/codes.git
+git checkout hacc-swm
 ./prepare
 mkdir build
 cd build
