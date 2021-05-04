@@ -45,7 +45,7 @@ make -j 4
 make install
 ```
 ## Install DUMPI
-As noted [here](https://github.com/codes-org/codes/wiki/installation) `libdumpi` needs to be dissabled.
+As noted [here](https://github.com/codes-org/codes/wiki/installation) `libdumpi` may optionally be disabled, however, it is enabled to create trace files from SWFFT. 
 ```
 git clone https://github.com/sstsimulator/sst-dumpi.git
 ./bootstrap.sh
