@@ -1,1 +1,1 @@
-Welcome to the codes wiki!
+This project is focused on simulating the network traffic of SWFFT/HACC. 
