@@ -51,9 +51,18 @@ git clone https://github.com/sstsimulator/sst-dumpi.git
 ./bootstrap.sh
 mkdir build
 cd build
-../configure --disable-libdumpi --enable-libundumpi CC=mpicc --prefix=/home/erangel/Threadwork/sst-dumpi/install
+../configure --prefix=/home/erangel/Threadwork/sst-dumpi/install --enable-libdumpi --enable-libundumpi CC=mpicc CXX=mpicxx
 make -j 4
 make install
+```
+## Install SWFFT
+```
+git clone https://xgitlab.cels.anl.gov/hacc/SWFFT.git
+cd SWFFT
+export DFFT_FFTW_HOME=/home/erangel/FFTW/install
+export DFFT_MPI_LDFLAGS="-L/home/erangel/Threadwork/sst-dumpi/install/lib -ldumpi"
+export LD_LIBRARY_PATH=/home/erangel/Threadwork/sst-dumpi/install/lib:$LD_LIBRARY_PATH
+make
 ```
 ## Install CODES
 This [reference guide](https://github.com/codes-org/codes/wiki/online-workloads) may be useful. The `hacc-swm` branch is based on `master`.
