@@ -1,5 +1,5 @@
 # Notes
-You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs `hacc-swm` branch of SWM and CODES. 
+You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs `hacc-swm` or `master` branch of SWM and CODES. 
 ## Argonne JLSE Environment Setup
 Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail.
 ```
