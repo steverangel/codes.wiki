@@ -1,7 +1,7 @@
 # Notes
 You will need to install ROSS, ARGOBOTS, SWM, and DUMPI before CODES. DUMPI support needs `hacc-swm` or `master` branch of SWM and CODES. 
 ## Argonne JLSE Environment Setup
-Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail.
+NOTE: Module `intelmpi` seems to have an issue causing some CODES verification tests via `make check` to fail.
 ```
 module purge
 module use /soft/modulefiles
@@ -56,6 +56,7 @@ make -j 4
 make install
 ```
 ## Install SWFFT
+NOTE: `MPI_DOUBLE_COMPLEX` is treated as a `user-defined-type` by DUMPI using OpenMPI. This causes an error when using CODES to replay.
 ```
 git clone https://xgitlab.cels.anl.gov/hacc/SWFFT.git
 cd SWFFT
