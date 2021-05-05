@@ -1,1 +1,1 @@
-This project is focused on simulating 3D distributed FFT network traffic for SWFFT and HACC. 
+This project is focused on simulating network workloads for 3D distributed FFTs using SWFFT and HACC. The workloads here are either replayed using the DUMPI MPI trace library (libdumpi), or generated *online* using SWM. 
