@@ -1,5 +1,5 @@
 # Introduction
-This project is focused on simulating network workloads for 3D distributed FFTs using SWFFT and HACC. The workloads here are either replayed using the DUMPI MPI trace library `libdumpi`, or generated *online* using SWM. 
+This project is focused on simulating network workloads for 3D distributed FFTs using SWFFT and HACC. The workloads here are either replayed from application traces using the [SST DUMPI Trace Library](https://github.com/sstsimulator/sst-dumpi), or generated *online* using SWM. 
 
 ## References
 * [Scalable Workload Models for System Simulations](https://hpc.pnl.gov//modsim/2014/Presentations/Thompson.pdf)
