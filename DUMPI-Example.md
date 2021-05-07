@@ -1,5 +1,5 @@
 # Using DUMPI with SWFFT
-This is a simple example to create and view trace files. 
+This is a simple example to create and view application trace files.
 ## Creating MPI Trace Files
 To create MPI trace files, you must link your application to `libdumpi` -- see the SWFFT example on the [Installing Software](https://github.com/steverangel/codes/wiki/Installing-Software) page. Hooks for all MPI calls will automatically be embedded, i.e., there is no need to edit any user code. 
 ### Configure DUMPI
